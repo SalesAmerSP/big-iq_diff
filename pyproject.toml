@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bigiq-diff"
+version = "1.0.0"
+description = "F5 BIG-IQ Centralized Management REST API count and migration diff toolkit (v8.3.0 to v8.4.2.3)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "requests>=2.31.0,<3.0.0",
+    "urllib3>=2.0.0,<3.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.setuptools]
+packages = ["bigiq_client"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
